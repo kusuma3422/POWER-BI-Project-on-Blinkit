@@ -88,3 +88,6 @@ Some important DAX formulas used in this project:
 
 ```DAX
 Total Sales = SUM(Sales[Sales Amount])
+Average Sales = AVERAGE(Sales[Sales Amount])
+Number of Items = COUNT(Sales[Item Identifier])
+Average Rating = AVERAGE(Sales[Rating])
